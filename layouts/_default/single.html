@@ -25,6 +25,12 @@
                 <span>{{ .ReadingTime }} min read</span>
                 {{- partial "tested.html" . }}
             </div>
+            <div class="social-share">
+              <span class="share-label">Share this article:</span>
+              <div class="share-icons">
+                  {{ partial "share-icons.html" . }}
+              </div>
+            </div>
         </header>
 
         {{ partial "tldr.html" . }}
