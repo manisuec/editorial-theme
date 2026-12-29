@@ -15,11 +15,11 @@
       {{ else if and (eq .Kind "term") (eq .Data.Plural "categories") }}
         Tech Insights on {{ .Title }}
       {{ else if and (eq .Kind "taxonomy") (eq .Data.Plural "categories")  }}
-        {{ .Site.Title }}
+        All {{ .Title }} | Tech Insights
       {{ else if and (eq .Kind "taxonomy") (eq .Data.Plural "tags") }}
         Tech Insights on {{ .Title }}
       {{ else if and (eq .Kind "term") (eq .Data.Plural "tags") }}
-        Tech Insights on {{ .Title }}
+        Posts tagged {{ .Title }} | Tech Insights
       {{ else }}
         {{ .Title }}
       {{ end }}
